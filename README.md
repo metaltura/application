@@ -1,5 +1,7 @@
 # metaltura/application
 
+> **Dépôt archivé.** La bibliothèque metaltura tient maintenant dans un seul dépôt, [`metaltura/library`](https://github.com/metaltura/library), à partir de son étiquette [`v3.0.0`](https://github.com/metaltura/library/tree/v3.0.0) (PLAT-1780). Ce dépôt reste lisible à ses étiquettes `v1.0.0` à `v2.1.0`.
+
 Le métamodèle d'application et ce que toutes les piles partagent : les patrons qui écrivent une application depuis un domaine, et les patrons de génération communs. Les dépôts d'une pile spécialisent ce métamodèle :
 
 - `node` ;
